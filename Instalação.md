@@ -21,13 +21,13 @@
 
 4. Crie seu **Banco de Dados** e **Importe** o arquivo _jestor\_test.sql_ contido neste repositório:
   
-5. Configure os dados de acesso ao **Banco de Dados** no arquivo **Config**:
+5. Configure os dados de acesso ao **Banco de Dados** no arquivo **Config** no diretório _source/Config_:
   ```
   "dbname" => "nome_de_seu_banco"
   "username" => "usuario",
   "passwd" => "senha",
   ```
-5. Configure a **URL** do site no arquivo **Config**:
+5. Configure a **URL** do site no arquivo **Config** no diretório _source/Config_:
   ```
   "root" => "url_site"
   ```
