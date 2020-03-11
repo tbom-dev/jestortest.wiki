@@ -20,10 +20,7 @@
   ```
 
 4. Crie seu **Banco de Dados** e **Importe** o arquivo _jestor\_test.sql_ contido neste repositório:
-  ```
-  sudo ./xampp-linux-x64-7.3.6-0-installer.run
-  ```
-
+  
 5. Configure os dados de acesso ao **Banco de Dados** no arquivo **Config**:
   ```
   "dbname" => "nome_de_seu_banco"
